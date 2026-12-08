@@ -1,0 +1,260 @@
+/* ---------- Ausflüge ---------- */
+.pui-ausfluege {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.pui-ausflug {
+    background: #FFFFFF;
+    border: 1px solid #E3DACD;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.pui-ausflug--naechster {
+    border: 2px solid #E9654C;
+    background: #FBE5DF;
+}
+
+.pui-label {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #B83E28;
+}
+
+.pui-datum {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #2A2724;
+}
+
+.pui-titel {
+    margin: 4px 0 8px;
+    font-size: 22px;
+    line-height: 1.25;
+}
+
+.pui-treffpunkt,
+.pui-beschreibung,
+.pui-anzahl {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #2A2724;
+}
+
+.pui-anzahl {
+    color: #6B635B;
+}
+
+.pui-status {
+    margin: 0 0 8px;
+    font-weight: 700;
+    color: #2F7D4F;
+}
+
+.pui-button {
+    display: inline-block;
+    width: 100%;
+    min-height: 48px;
+    padding: 0 24px;
+    border: 2px solid #B83E28;
+    border-radius: 999px;
+    background: #B83E28;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.pui-button:hover,
+.pui-button:focus {
+    background: #9E3421;
+    border-color: #9E3421;
+}
+
+.pui-button--zweit {
+    background: transparent;
+    color: #B83E28;
+}
+
+.pui-button--zweit:hover,
+.pui-button--zweit:focus {
+    background: #FBE5DF;
+    color: #9E3421;
+}
+
+.pui-teilnehmerliste {
+    margin-top: 16px;
+    font-size: 15px;
+}
+
+.pui-teilnehmerliste summary {
+    cursor: pointer;
+    font-weight: 700;
+    min-height: 32px;
+}
+
+/* ---------- Verwaltung für Obmänner ---------- */
+.pui-verwaltung {
+    max-width: 640px;
+    margin: 0 auto 32px;
+    background: #FFFFFF;
+    border: 1px solid #E3DACD;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.pui-verwaltung h2 {
+    margin: 0 0 16px;
+    font-size: 22px;
+}
+
+.pui-formular {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pui-formular label {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2A2724;
+    margin-top: 8px;
+}
+
+.pui-formular input,
+.pui-formular textarea {
+    font-size: 18px;
+    min-height: 48px;
+    padding: 8px 12px;
+    border: 1px solid #6B635B;
+    border-radius: 8px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.pui-formular button {
+    margin-top: 16px;
+}
+
+.pui-meldung {
+    max-width: 640px;
+    margin: 0 auto 16px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background: #FBE5DF;
+    color: #2A2724;
+    font-weight: 700;
+}
+
+.pui-zeile {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border-top: 1px solid #E3DACD;
+}
+
+.pui-titel-klein {
+    margin: 4px 0;
+    font-size: 18px;
+}
+
+.pui-aktionen {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.pui-aktionen .pui-button {
+    width: auto;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.pui-button--loeschen {
+    background: transparent;
+    color: #6B635B;
+    border-color: #6B635B;
+}
+
+.pui-button--loeschen:hover,
+.pui-button--loeschen:focus {
+    background: #F1EFE8;
+    color: #2A2724;
+    border-color: #2A2724;
+}
+
+.pui-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #B83E28;
+    font-weight: 700;
+}
+
+/* ---------- Einverständniserklärungen ---------- */
+.pui-schritte {
+    margin: 8px 0 16px;
+    padding-left: 24px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.pui-schritte li {
+    margin: 0 0 8px;
+}
+
+/* Link unter dem Schritt: eigene Zeile, wenig Abstand, trotzdem 48px Tippfläche */
+.pui-link--extern {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    margin: -6px 0 -4px;
+    padding: 0;
+    line-height: 1.3;
+}
+
+.pui-formular input[type="file"] {
+    min-height: 48px;
+    padding: 10px;
+    background: #FAF6F0;
+    border: 1px dashed #6B635B;
+    cursor: pointer;
+}
+
+
+/* ---------- Kopfbereich ---------- */
+.pui-kopf {
+    max-width: 640px;
+    margin: 0 auto 24px;
+    padding: 16px 0;
+    border-bottom: 1px solid #E3DACD;
+}
+
+.pui-gruss {
+    font-size: 26px;
+    font-weight: 700;
+    color: #2A2724;
+    margin: 0 0 8px;
+}
+
+.pui-kopf-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}
+
+.pui-kopf-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+}
